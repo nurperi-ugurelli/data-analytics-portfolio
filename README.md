@@ -5,7 +5,9 @@ Hi! I'm **Nur Peri Uğurelli**, a senior undergraduate student in **Econometrics
 ## Education & Certifications
 - **Akdeniz University** — B.Sc. in Econometrics *(Ongoing, expected graduation: May 2027)*
 - **Anadolu University (Open Education Faculty)** — Associate Degree in Securities and Capital Markets *(Completed)*
-- [Deloitte Australia – Data Analytics Job Simulation (Forage, Dec 2026)](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6b34208209fc54cc8c2211b7_1798652425285_completion_certificate.pdf)This repository serves as my central portfolio documenting hands-on data cleaning, SQL queries, dashboard reporting, and virtual job simulations.
+- [Deloitte Australia – Data Analytics Job Simulation (Forage, Dec 2026)](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6b34208209fc54cc8c2211b7_1798652425285_completion_certificate.pdf)
+
+- This repository serves as my central portfolio documenting hands-on data cleaning, SQL queries, dashboard reporting, and virtual job simulations.
 
 ## Tech Stack & Tools
 - **Databases & Querying:** SQL
